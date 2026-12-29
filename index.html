@@ -50,6 +50,8 @@ dialog{border:0;border-radius:10px;padding:0;width:min(1000px,94vw);height:88vh;
 footer{position:fixed;right:0;bottom:0;left:0;background:#fff;border-top:1px solid var(--line);padding:5px max(20px,3vw);display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--sub)}footer button{min-height:28px;font-size:13px;color:var(--sub)}
 @media(max-width:860px){header label{flex-wrap:wrap}.staff{grid-template-columns:minmax(0,1fr)}.f{grid-template-columns:repeat(2,minmax(0,1fr))}.todo{grid-template-columns:repeat(2,minmax(0,1fr))}.todo button{border-bottom:1px solid var(--line)}.person{grid-template-columns:minmax(0,1fr) 110px}td.nm,th.nm{width:150px;min-width:150px}}
 
+.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.slot{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;border:2px dashed #9fb0cc;border-radius:8px;padding:14px}.slot b{flex:1 1 150px}.slot.on{background:var(--soft);border-color:var(--navy)}
+@media(max-width:600px){.slots{grid-template-columns:minmax(0,1fr)}}
 .login{max-width:380px;margin:6vh auto;display:grid;gap:14px}.login label{font-size:15px;color:var(--sub)}.login p{margin:0;color:var(--sub)}.err{color:var(--red)!important}
 header button{background:transparent;color:#fff;border-color:#8fa3c9}header button:hover{background:var(--deep)}header button[aria-pressed=true]{background:#fff;color:var(--navy)}
 #busy{position:fixed;top:0;left:0;height:4px;width:0;background:#ffb84d;z-index:20}.busy #busy{width:85%;transition:width 6s ease-out}
@@ -62,4 +64,4 @@ td select,td button{height:36px;min-height:36px;padding:2px 10px;width:auto}
 <footer><span id="note"></span><span>Made by 현재진행형</span></footer>
 <dialog id="dlg"><div class="dh"><b id="dn"></b><button id="dw">새 창에서 열기</button><button id="dd">내려받기</button><button id="dc" class="main">닫기</button></div><div id="dv"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="config.js"></script><script src="app.js"></script></body></html>
+<script src="config.js?v=2"></script><script src="app.js?v=2"></script></body></html>
