@@ -58,10 +58,23 @@ header button{background:transparent;color:#fff;border-color:#8fa3c9}header butt
 .code{font:700 16px Consolas,monospace;letter-spacing:1px}.pick{display:grid;gap:6px;margin:12px 0}.pick label{display:flex;gap:8px;align-items:center}.pick input{width:20px;height:20px}
 td select,td button{height:36px;min-height:36px;padding:2px 10px;width:auto}
 @media(prefers-reduced-motion:reduce){.busy #busy{transition:none}}
+/* 꾸미기 */
+body{background:#f3f5f9}
+header{display:block;background:#fff;color:var(--ink);padding:0;box-shadow:0 1px 0 var(--line)}header::before,body.out::before{content:'';display:block;height:5px;background:linear-gradient(90deg,#0a8fd8 0 60%,#f15a22 0 80%,#b5cf2f 0)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(20px,3vw)}header .top h1{color:var(--navy);font-size:23px}#logo{height:46px;width:auto;max-width:46vw;object-fit:contain}
+#nav{display:flex;gap:4px 6px;flex-wrap:wrap;align-items:center;background:var(--navy);color:#fff;padding:7px max(20px,3vw)}#nav:empty{display:none}#nav b{font-size:16px}
+#nav .who{margin-left:auto;font-size:14px;color:#dbe5f7;margin-right:12px}#nav select{height:36px}#nav button{min-height:36px;border-color:transparent;color:#dbe5f7}#nav button:hover{background:var(--deep)}#nav button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:700}#nav #out{border-color:#8fa3c9;margin-left:8px;color:#fff}
+.todo{background:#fff;border-radius:10px}.todo button{background:#fff}.todo button:nth-child(2) b{color:#c2410c}.todo button:nth-child(3) b,.todo button:nth-child(4) b{color:var(--red)}.todo button[aria-pressed=true] b{color:#fff}
+.scroll{border-radius:10px;background:#fff}tbody tr:not(.sub):not(.tot):hover td{background:#f7faff}
+.staff aside,.staff section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px}.staff{gap:20px;grid-template-columns:290px minmax(0,1fr)}
+body.out{background:#e9eef6}body.out header{display:none}
+.login{max-width:430px;background:#fff;border-radius:14px;padding:36px 36px 28px;margin:9vh auto;box-shadow:0 12px 40px #16284a1f;gap:16px}.login .lg{width:100%;max-width:300px;margin:0 auto;display:block}.login .lt{text-align:center;color:var(--navy);font-weight:700;font-size:19px;padding-bottom:8px}.login input{height:46px;margin-top:4px}.login button{min-height:48px;font-weight:700}.login p:last-child{font-size:14px;text-align:center}.login .err:empty{display:none}
+@media(max-width:860px){.staff{grid-template-columns:minmax(0,1fr)}#logo{height:32px}.top h1{font-size:19px}}
+@media(max-width:480px){.login{padding:26px 20px;margin:4vh auto}}
 </style></head><body><div id="busy"></div>
-<header><div><h1>산업연구부 운영사업 취합</h1><p id="sub">(재)환동해산업연구원</p></div><div id="nav" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center"></div></header>
+<header><div class="top"><h1>산업연구부 운영사업 취합</h1><img id="logo" alt="환동해산업연구원"></div><div id="nav"></div></header>
 <main id="app"></main>
 <footer><span id="note"></span><span>Made by 현재진행형</span></footer>
 <dialog id="dlg"><div class="dh"><b id="dn"></b><button id="dw">새 창에서 열기</button><button id="dd">내려받기</button><button id="dc" class="main">닫기</button></div><div id="dv"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="config.js?v=5"></script><script src="app.js?v=5"></script></body></html>
+<script src="config.js?v=6"></script><script src="logo.js?v=6"></script><script src="app.js?v=6"></script></body></html>
